@@ -1,4 +1,4 @@
-# CalmPhone
+# Dot-Launcher
 
 A minimal, retro-LCD Android home launcher built for intentional phone use—zero clutter, tactile pixel iconography, built-in offline tools, and conscious friction before opening distracting apps.
 
